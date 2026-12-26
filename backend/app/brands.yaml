@@ -1,0 +1,16 @@
+# Per-brand configuration (G2). Anything not set falls back to `default`.
+# allowed_actions: reattempt | address | prepaid | rto
+# languages: en | hinglish | hi | ta  (replies fall back to English if the customer's language isn't enabled)
+default:
+  tone: friendly
+  allowed_actions: [reattempt, address, prepaid, rto]
+  languages: [en, hinglish, hi, ta]
+
+brands:
+  Wakefit:
+    tone: formal
+  boAt:
+    tone: friendly
+  # Example of a brand that does not allow switching to prepaid:
+  # SomeBrand:
+  #   allowed_actions: [reattempt, address, rto]

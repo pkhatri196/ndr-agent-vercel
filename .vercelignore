@@ -1,0 +1,8 @@
+.venv
+data
+eval
+scripts
+backend/tests
+docs
+**/__pycache__
+*.db
